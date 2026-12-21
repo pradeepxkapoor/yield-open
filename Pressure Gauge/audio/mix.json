@@ -1,0 +1,15 @@
+{
+  "duration_seconds": 7.5,
+  "sample_rate": 48000,
+  "seed": 542,
+  "levels_db": {
+    "Mill": 0,
+    "Movement": 0,
+    "Glass": 0,
+    "Spring": 0
+  },
+  "room_seconds": 1.85,
+  "room_gain": 0.29,
+  "target_lufs": -14,
+  "peak_dbtp": -1.8
+}

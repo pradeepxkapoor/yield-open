@@ -1,0 +1,55 @@
+{
+  "title": "The Oil Line",
+  "frames": 168,
+  "movie": "preview/oil-line.mp4",
+  "files": [
+    "scenes/Oil Line.blend",
+    "scenes/Sound edit.blend",
+    "preview/oil-line.mp4",
+    "preview/oil-line.png",
+    "scene/build.py",
+    "workflow/render.py",
+    "workflow/finish.py",
+    "audio/mix.py",
+    "CREDITS.md",
+    "README.md",
+    "LICENSE",
+    "workflow/DriveBelt.cube",
+    "props/motion.json",
+    "reference-prompt.txt",
+    "workflow/export_motion.py",
+    "index.html",
+    "audio/mix/Oil Line.wav"
+  ],
+  "markers": [
+    [
+      1,
+      "Oil pressure"
+    ],
+    [
+      32,
+      "Seal lifts"
+    ],
+    [
+      56,
+      "Jet forms"
+    ],
+    [
+      90,
+      "Crown"
+    ],
+    [
+      119,
+      "Breakup"
+    ],
+    [
+      139,
+      "Splash"
+    ],
+    [
+      168,
+      "Reflection"
+    ]
+  ],
+  "fps": 24
+}

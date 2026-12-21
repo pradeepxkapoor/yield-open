@@ -1,0 +1,114 @@
+{
+  "flywheel": {
+    "file": "flywheel.glb",
+    "source_object": "Twenty tonne flywheel",
+    "origin": "Axle center",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      8.504,
+      8.504,
+      3.2985
+    ],
+    "triangles": 204788,
+    "materials": 10
+  },
+  "pendulum": {
+    "file": "pendulum.glb",
+    "source_object": "Ball and sling",
+    "origin": "Sphere center",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      2.58,
+      10.29801,
+      2.58
+    ],
+    "triangles": 59212,
+    "materials": 7
+  },
+  "brake": {
+    "file": "brake.glb",
+    "source_object": "Brake shoe",
+    "origin": "Mounting foot",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      1.53,
+      2.13382,
+      1.82
+    ],
+    "triangles": 20796,
+    "materials": 11
+  },
+  "guard": {
+    "file": "guard.glb",
+    "source_object": "Framed shield",
+    "origin": "Center of impact",
+    "axis_blender": "X",
+    "axis_gltf": "+X",
+    "size_m_xyz_gltf": [
+      0.542,
+      4.4675,
+      3.617
+    ],
+    "triangles": 23548,
+    "materials": 9
+  },
+  "governor": {
+    "file": "governor.glb",
+    "source_object": "Governor wheel",
+    "origin": "Axle center",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      1.896,
+      1.896,
+      0.6955
+    ],
+    "triangles": 22952,
+    "materials": 7
+  },
+  "pinion": {
+    "file": "pinion.glb",
+    "source_object": "Pinion",
+    "origin": "Axle center",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      1.276,
+      1.276,
+      0.7255
+    ],
+    "triangles": 18408,
+    "materials": 7
+  },
+  "suspension": {
+    "file": "suspension.glb",
+    "source_object": "Safety sling 0",
+    "origin": "Bottom of cable",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      0.11439,
+      7.74839,
+      0.11463
+    ],
+    "triangles": 50852,
+    "materials": 4
+  },
+  "bolt": {
+    "file": "bolt.glb",
+    "source_object": "Freed stud",
+    "origin": "Beneath hex head",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.216,
+      0.216,
+      0.49196
+    ],
+    "triangles": 3100,
+    "materials": 3
+  }
+}

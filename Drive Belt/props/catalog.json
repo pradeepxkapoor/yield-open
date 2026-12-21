@@ -1,0 +1,114 @@
+{
+  "pulley": {
+    "file": "pulley.glb",
+    "source_object": "Clockwise flywheel",
+    "origin": "Shaft axis",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.57636,
+      0.57636,
+      0.61598
+    ],
+    "triangles": 258236,
+    "materials": 10
+  },
+  "journal": {
+    "file": "journal.glb",
+    "source_object": "Fixed journal",
+    "origin": "Shaft axis",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.1265,
+      0.5984,
+      0.55575
+    ],
+    "triangles": 29712,
+    "materials": 9
+  },
+  "clamp": {
+    "file": "clamp.glb",
+    "source_object": "Clamp 01",
+    "origin": "Hinge pin",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.0334,
+      0.0111,
+      0.02052
+    ],
+    "triangles": 5916,
+    "materials": 6
+  },
+  "gallery": {
+    "file": "gallery.glb",
+    "source_object": "Window gallery",
+    "origin": "Wall base",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      1.7226,
+      1.70122,
+      0.12974
+    ],
+    "triangles": 45180,
+    "materials": 19
+  },
+  "splice": {
+    "file": "splice.glb",
+    "source_object": "Clamp 01",
+    "origin": "Middle of hinge row",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.03344,
+      0.01198,
+      0.22401
+    ],
+    "triangles": 65076,
+    "materials": 6
+  },
+  "belt": {
+    "file": "belt.glb",
+    "source_object": "Recoil | ribbed carcass",
+    "origin": "Centre of drum",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      1.95655,
+      0.61398,
+      0.24693
+    ],
+    "triangles": 296996,
+    "materials": 15
+  },
+  "rupture": {
+    "file": "rupture.glb",
+    "source_object": "Recoil | ribbed carcass",
+    "origin": "Centre of drum",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      1.7396,
+      0.65693,
+      0.24499
+    ],
+    "triangles": 291080,
+    "materials": 15
+  },
+  "spoke": {
+    "file": "spoke.glb",
+    "source_object": "Rib",
+    "origin": "Shaft axis",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.23773,
+      0.08072,
+      0.05143
+    ],
+    "triangles": 4808,
+    "materials": 9
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "seed": 617,
+  "samples": 96,
+  "exposure": -1.18,
+  "shutter": 0.28,
+  "enamel_dark": "061d22",
+  "enamel_light": "0c5448",
+  "gold_dark": "a66519",
+  "gold_light": "ffd177",
+  "wheel_speed": 1,
+  "initial_dust": true,
+  "spray_count": 390,
+  "dust_count": 41,
+  "viscosity": 5
+}

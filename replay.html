@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yield | Flywheel replay</title>
+<link rel="stylesheet" href="library/studio.css">
+<header>
+<a href="#top" class="mark">YIELD <span>FLYWHEEL STUDY</span></a>
+<nav><a href="Making of/index.html">Slides ↗</a><a href="Making of/prompts/index.html">Prompts ↗</a><a href="https://github.com/pradeepxkapoor/yield-open/releases/tag/v1.0.0">Complete studio ↗</a></nav>
+</header>
+<main id="top">
+<section id="parts">
+<div class="lead"><h1>Inside the flywheel</h1><p>Watch 26 parts separate in the final shot.<br>Pause at frame 82 to see the rim open.</p></div>
+<div class="explore">
+<aside>
+<label for="search">Find a part</label>
+<input id="search" type="search" placeholder="Try hub, rim or spoke" autocomplete="off">
+<select hidden id="filter" aria-label="Filter parts by scene"><option value="all">All parts</option></select>
+<div id="results" role="group" aria-label="Models"></div>
+</aside>
+<div class="right">
+<div id="stage">
+<canvas id="model" aria-label="Rotate by dragging or using arrow keys. Plus and minus change zoom. Zero resets." tabindex="0"></canvas>
+<div class="plate"><small id="group"></small><h2 id="heading"></h2></div>
+<div class="controls"><button id="down" aria-label="Zoom out">−</button><button id="up" aria-label="Zoom in">+</button><button id="reset">Reset view</button></div>
+<div id="info" role="status">Opening the wheel…</div>
+<small class="instructions">Drag to turn &nbsp; / &nbsp; Scroll to zoom</small>
+</div>
+<div id="transport"><button id="play">Play</button><input type="range" min="1" max="312" value="1" id="frame" aria-label="Collapse frame"><output id="clock" for="frame"></output></div>
+<div id="readout"><span id="measure"></span><a id="take" download>Download GLB ↓</a></div>
+</div>
+</div>
+<p class="note">Drag to rotate. Use the scroll wheel to zoom and press 0 to reset. Select a part to download its full mesh. The motion file records all 312 frames. <a href="Cascade/README.md">How the collapse works</a></p>
+</section>
+</main>
+<footer><a href="README.md">Getting started</a><a href="CREDITS.md">Sources and rights</a><a href="LICENSE">Original work license</a><a href="#top">Back to top ↑</a></footer>
+<script src="library/catalog.js"></script>
+<script src="library/viewer.js"></script>
+<script src="library/desk.js"></script>
+</html>

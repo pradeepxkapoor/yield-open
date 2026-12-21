@@ -1,0 +1,14 @@
+{
+  "seed": 319,
+  "samples": 160,
+  "exposure": -1.82,
+  "shutter": 0.345,
+  "enamel_dark": "051d21",
+  "enamel_light": "0e4740",
+  "gold_dark": "ad6d22",
+  "gold_light": "f6c871",
+  "glass_rays": 34,
+  "wheel_speed": 2.24,
+  "wire_breaks": 14,
+  "initial_dust": true
+}

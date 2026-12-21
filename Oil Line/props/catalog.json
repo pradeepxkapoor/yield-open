@@ -1,0 +1,100 @@
+{
+  "nut": {
+    "file": "nut.glb",
+    "source_object": "Hex compression nut",
+    "origin": "On pipe axis",
+    "axis_blender": "X",
+    "axis_gltf": "+X",
+    "size_m_xyz_gltf": [
+      0.01314,
+      0.04474,
+      0.051
+    ],
+    "triangles": 17184,
+    "materials": 4
+  },
+  "threads": {
+    "file": "threads.glb",
+    "source_object": "Union body",
+    "origin": "On pipe axis",
+    "axis_blender": "X",
+    "axis_gltf": "+X",
+    "size_m_xyz_gltf": [
+      0.042,
+      0.038,
+      0.038
+    ],
+    "triangles": 41340,
+    "materials": 7
+  },
+  "olive": {
+    "file": "olive.glb",
+    "source_object": "Olive",
+    "origin": "Ferrule centre",
+    "axis_blender": "X",
+    "axis_gltf": "+X",
+    "size_m_xyz_gltf": [
+      0.00481,
+      0.0332,
+      0.0332
+    ],
+    "triangles": 8640,
+    "materials": 2
+  },
+  "housing": {
+    "file": "housing.glb",
+    "source_object": "Gauge housing",
+    "origin": "Dial centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.4134,
+      0.42775,
+      0.10048
+    ],
+    "triangles": 117780,
+    "materials": 10
+  },
+  "valve": {
+    "file": "valve.glb",
+    "source_object": "Gate valve",
+    "origin": "Valve stem",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      0.4513,
+      0.12927,
+      0.0986
+    ],
+    "triangles": 19844,
+    "materials": 8
+  },
+  "feed": {
+    "file": "feed.glb",
+    "source_object": "Feed assembly",
+    "origin": "Gauge centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.82336,
+      0.22806,
+      0.06518
+    ],
+    "triangles": 35244,
+    "materials": 8
+  },
+  "wheel": {
+    "file": "wheel.glb",
+    "source_object": "Pump wheel",
+    "origin": "Shaft",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.92183,
+      0.92183,
+      0.29105
+    ],
+    "triangles": 199164,
+    "materials": 10
+  }
+}

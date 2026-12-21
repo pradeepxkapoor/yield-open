@@ -1,0 +1,63 @@
+{
+  "title": "Redline",
+  "frames": 180,
+  "movie": "preview/pressure-gauge.mp4",
+  "files": [
+    "scenes/Pressure Gauge.blend",
+    "scenes/Sound edit.blend",
+    "preview/pressure-gauge.mp4",
+    "preview/pressure-gauge.png",
+    "scene/build.py",
+    "workflow/render.py",
+    "workflow/finish.py",
+    "audio/mix.py",
+    "CREDITS.md",
+    "README.md",
+    "LICENSE",
+    "workflow/DriveBelt.cube",
+    "props/motion.json",
+    "reference-prompt.txt",
+    "workflow/export_motion.py",
+    "index.html",
+    "audio/mix/Pressure Gauge.wav"
+  ],
+  "markers": [
+    [
+      1,
+      "Pressure rising"
+    ],
+    [
+      24,
+      "Hesitation"
+    ],
+    [
+      48,
+      "Warning band"
+    ],
+    [
+      71,
+      "Stop pin"
+    ],
+    [
+      85,
+      "Glass lets go"
+    ],
+    [
+      116,
+      "Buckle"
+    ],
+    [
+      133,
+      "Pinion flies"
+    ],
+    [
+      153,
+      "Needle falls"
+    ],
+    [
+      180,
+      "Union"
+    ]
+  ],
+  "fps": 24
+}

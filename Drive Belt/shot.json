@@ -1,0 +1,20 @@
+{
+  "title": "The Drive Belt",
+  "frames": 168,
+  "movie": "preview/drive-belt.mp4",
+  "files": [
+    "scenes/Drive Belt.blend",
+    "scenes/Sound edit.blend",
+    "preview/drive-belt.mp4",
+    "preview/drive-belt.png",
+    "scene/build.py",
+    "workflow/render.py",
+    "workflow/finish.py",
+    "audio/mix.py",
+    "CREDITS.md",
+    "README.md",
+    "LICENSE",
+    "workflow/DriveBelt.cube",
+    "props/motion.json"
+  ]
+}

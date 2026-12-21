@@ -1,0 +1,15 @@
+{
+  "duration_seconds": 13,
+  "sample_rate": 48000,
+  "seed": 636,
+  "levels_db": {
+    "Mill": 0,
+    "Iron": 0,
+    "Impact": 0,
+    "Falling": 0
+  },
+  "room_seconds": 1.85,
+  "room_gain": 0.29,
+  "target_lufs": -14,
+  "peak_dbtp": -1.8
+}

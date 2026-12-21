@@ -1,0 +1,9 @@
+YIELD    /    The Oil Line
+
+Image direction    |    GPT Image 2.6 Sunburst
+Inputs in order    |    Redline, ungraded frame 180. First Strike, mill and wheel.
+
+A single dazzling cinematic macro shot, high speed photography. Continue directly from the first image. We are now extremely close to that exact small BRASS HEXAGONAL COMPRESSION FITTING in the horizontal copper pipe at the bottom of the picture. The second image is the same old mill for the colour, the petrol green enamel flywheel with gold lining and the quality of daylight. Keep the copper pipe coming from lower left to middle right. The compression nut at the left third has suddenly backed off a little. Its finely turned threads and the bright copper olive inside are visible. Out of that narrow seam a curling sheet of translucent golden AMBER LUBRICATING OIL is exploding towards the upper right. Catch the very beautiful instant it pulls into fine long threads and round heavy beads with smoky amber centres and sharp pinpoints of white light. A few filaments already pinching apart. A single large oblong jewel of oil hangs in perfect focus and magnifies the upside-down green and gold machinery behind it. Thin bright rippled edges. Make the fluid the star. Glow comes entirely from sunlight through a distant arched factory window, warm rim light, rich teal shadows and dark forest-green bokeh, extremely tactile old scored, pitted, oiled metals. Photoreal, exceptionably fine detail. Widescreen 16:9 full bleed, no words, no lettering, no diagrams, no collage, no split frames. No human, no other tools, no added gauge, no fire, sparks or smoke.
+
+
+The rendered shot is a separately built 3D scene. The generated still is excluded from the reusable asset bundle.

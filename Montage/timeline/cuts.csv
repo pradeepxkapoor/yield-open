@@ -1,0 +1,12 @@
+Position,Chapter,Movie,Source in,Source out exclusive,Record in,Record out exclusive,Length in frames,Intent
+1,First Strike,strike.mp4,00:00:00:00,00:00:09:12,00:00:00:00,00:00:09:12,228,Slings catch the wheel.
+2,Plate Glass,glass.mp4,00:00:02:07,00:00:08:04,00:00:09:12,00:00:15:09,141,The same sphere opens a web of cracks.
+3,Filament,filament.mp4,00:00:02:03,00:00:09:09,00:00:15:09,00:00:22:15,174,Light catches the last curved slivers.
+4,Cobalt,porcelain.mp4,00:00:00:20,00:00:06:01,00:00:22:15,00:00:27:20,125,A hard rim breaks on one side.
+5,Steel,steel.mp4,00:00:01:08,00:00:06:00,00:00:27:20,00:00:32:12,112,The stripe follows a folding shell.
+6,Concrete,concrete.mp4,00:00:00:21,00:00:05:14,00:00:32:12,00:00:37:05,113,The beam fails between two supports.
+7,Ash,wood.mp4,00:00:01:05,00:00:05:12,00:00:37:05,00:00:41:12,103,A wedge opens the fibres along the grain.
+8,The Drive Belt,belt.mp4,00:00:00:00,00:00:07:00,00:00:41:12,00:00:48:12,168,"The last cord holds, then parts."
+9,Redline,gauge.mp4,00:00:00:00,00:00:07:12,00:00:48:12,00:00:56:00,180,The needle hits its stop.
+10,The Oil Line,oil.mp4,00:00:00:00,00:00:07:00,00:00:56:00,00:01:03:00,168,An amber drop reflects the engine hall.
+11,Cascade,cascade.mp4,00:00:00:00,00:00:13:00,00:01:03:00,00:01:16:00,312,The ropes part. The pendulum returns.

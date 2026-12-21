@@ -1,0 +1,478 @@
+{
+  "hub": {
+    "file": "hub.glb",
+    "source_object": "Central ironwork",
+    "origin": "Shaft centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      2.08,
+      2.08,
+      3.29906
+    ],
+    "triangles": 68724,
+    "materials": 11
+  },
+  "bearing": {
+    "file": "bearing.glb",
+    "source_object": "Trunnion • constrained fall",
+    "origin": "Shaft centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.89,
+      1.205,
+      0.57181
+    ],
+    "triangles": 8056,
+    "materials": 7
+  },
+  "pinion": {
+    "file": "pinion.glb",
+    "source_object": "Pinion",
+    "origin": "Small axle",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      1.276,
+      1.276,
+      0.7255
+    ],
+    "triangles": 18408,
+    "materials": 7
+  },
+  "governor": {
+    "file": "governor.glb",
+    "source_object": "Governor wheel",
+    "origin": "Reduction shaft",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      1.896,
+      1.896,
+      0.6955
+    ],
+    "triangles": 22952,
+    "materials": 7
+  },
+  "pendulum": {
+    "file": "pendulum.glb",
+    "source_object": "Ball and sling",
+    "origin": "Sphere centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      2.58,
+      10.29801,
+      2.58
+    ],
+    "triangles": 59212,
+    "materials": 7
+  },
+  "stairs": {
+    "file": "stairs.glb",
+    "source_object": "Broken stringers",
+    "origin": "Lower hinge",
+    "axis_blender": "X",
+    "axis_gltf": "+X",
+    "size_m_xyz_gltf": [
+      1.72,
+      6.59417,
+      6.92944
+    ],
+    "triangles": 15492,
+    "materials": 4
+  },
+  "landing": {
+    "file": "landing.glb",
+    "source_object": "Gallery overhang",
+    "origin": "Rear hinge",
+    "axis_blender": "X",
+    "axis_gltf": "+X",
+    "size_m_xyz_gltf": [
+      3.525,
+      1.461,
+      6.4
+    ],
+    "triangles": 1380,
+    "materials": 3
+  },
+  "rollers": {
+    "file": "rollers.glb",
+    "source_object": "Rollers tear free",
+    "origin": "Windlass mount",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.159,
+      3.004,
+      2.113
+    ],
+    "triangles": 14496,
+    "materials": 6
+  },
+  "sling-a": {
+    "file": "sling-a.glb",
+    "source_object": "Sling tail 0",
+    "origin": "Eye",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      0.41276,
+      0.80829,
+      0.31802
+    ],
+    "triangles": 12156,
+    "materials": 4
+  },
+  "sling-b": {
+    "file": "sling-b.glb",
+    "source_object": "Sling tail 1",
+    "origin": "Eye",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      0.28999,
+      0.90157,
+      0.28297
+    ],
+    "triangles": 12660,
+    "materials": 4
+  },
+  "rim-00": {
+    "file": "rim-00.glb",
+    "source_object": "Segment 00",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.7918,
+      1.75844,
+      0.94136
+    ],
+    "triangles": 17580,
+    "materials": 9
+  },
+  "rib-00": {
+    "file": "rib-00.glb",
+    "source_object": "Rib 00",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-01": {
+    "file": "rim-01.glb",
+    "source_object": "Segment 01",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.80458,
+      1.71749,
+      0.94136
+    ],
+    "triangles": 17024,
+    "materials": 9
+  },
+  "rim-02": {
+    "file": "rim-02.glb",
+    "source_object": "Segment 02",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.81787,
+      1.9094,
+      0.94136
+    ],
+    "triangles": 17484,
+    "materials": 9
+  },
+  "rib-02": {
+    "file": "rib-02.glb",
+    "source_object": "Rib 02",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-03": {
+    "file": "rim-03.glb",
+    "source_object": "Segment 03",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.78064,
+      1.60968,
+      0.94136
+    ],
+    "triangles": 16864,
+    "materials": 9
+  },
+  "rim-04": {
+    "file": "rim-04.glb",
+    "source_object": "Segment 04",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.82649,
+      1.87168,
+      0.94136
+    ],
+    "triangles": 17548,
+    "materials": 9
+  },
+  "rib-04": {
+    "file": "rib-04.glb",
+    "source_object": "Rib 04",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-05": {
+    "file": "rim-05.glb",
+    "source_object": "Segment 05",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.77451,
+      1.54313,
+      0.94136
+    ],
+    "triangles": 16992,
+    "materials": 9
+  },
+  "rim-06": {
+    "file": "rim-06.glb",
+    "source_object": "Segment 06",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.82958,
+      1.74434,
+      0.94136
+    ],
+    "triangles": 17676,
+    "materials": 9
+  },
+  "rib-06": {
+    "file": "rib-06.glb",
+    "source_object": "Rib 06",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-07": {
+    "file": "rim-07.glb",
+    "source_object": "Segment 07",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.80501,
+      1.87087,
+      0.94136
+    ],
+    "triangles": 17184,
+    "materials": 9
+  },
+  "rim-08": {
+    "file": "rim-08.glb",
+    "source_object": "Segment 08",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.822,
+      1.82969,
+      0.94136
+    ],
+    "triangles": 17452,
+    "materials": 9
+  },
+  "rib-08": {
+    "file": "rib-08.glb",
+    "source_object": "Rib 08",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-09": {
+    "file": "rim-09.glb",
+    "source_object": "Segment 09",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.80212,
+      1.71053,
+      0.94136
+    ],
+    "triangles": 16800,
+    "materials": 9
+  },
+  "rim-10": {
+    "file": "rim-10.glb",
+    "source_object": "Segment 10",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.80809,
+      1.77333,
+      0.94136
+    ],
+    "triangles": 17516,
+    "materials": 9
+  },
+  "rib-10": {
+    "file": "rib-10.glb",
+    "source_object": "Rib 10",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-11": {
+    "file": "rim-11.glb",
+    "source_object": "Segment 11",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.81158,
+      1.74794,
+      0.94136
+    ],
+    "triangles": 17056,
+    "materials": 9
+  },
+  "rim-12": {
+    "file": "rim-12.glb",
+    "source_object": "Segment 12",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.78575,
+      1.60494,
+      0.94136
+    ],
+    "triangles": 17452,
+    "materials": 9
+  },
+  "rib-12": {
+    "file": "rib-12.glb",
+    "source_object": "Rib 12",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-13": {
+    "file": "rim-13.glb",
+    "source_object": "Segment 13",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.81817,
+      1.73465,
+      0.94136
+    ],
+    "triangles": 16864,
+    "materials": 9
+  },
+  "rim-14": {
+    "file": "rim-14.glb",
+    "source_object": "Segment 14",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.81145,
+      1.76374,
+      0.94136
+    ],
+    "triangles": 17420,
+    "materials": 9
+  },
+  "rib-14": {
+    "file": "rib-14.glb",
+    "source_object": "Rib 14",
+    "origin": "Strut centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      3.50815,
+      1.19121,
+      0.75888
+    ],
+    "triangles": 4808,
+    "materials": 9
+  },
+  "rim-15": {
+    "file": "rim-15.glb",
+    "source_object": "Segment 15",
+    "origin": "Arc centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.8075,
+      1.72434,
+      0.94136
+    ],
+    "triangles": 16928,
+    "materials": 9
+  }
+}

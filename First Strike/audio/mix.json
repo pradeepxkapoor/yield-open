@@ -1,0 +1,23 @@
+{
+  "duration_seconds": 9.5,
+  "sample_rate": 48000,
+  "seed": 374,
+  "levels_db": {
+    "Mill": 0,
+    "Glass": 0,
+    "Iron": 0,
+    "Sling": 0
+  },
+  "cues": {
+    "glass": 2,
+    "release": 2.747,
+    "brake": 3.659,
+    "wheel": 4.74,
+    "catch": 7.438,
+    "strands": 7.66
+  },
+  "room_seconds": 2.14,
+  "room_gain": 0.42,
+  "target_lufs": -14,
+  "peak_dbtp": -1.8
+}

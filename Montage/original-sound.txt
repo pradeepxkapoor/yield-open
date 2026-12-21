@@ -1,0 +1,114 @@
+YIELD
+Six studies of material failure
+Revised stereo soundtrack
+
+72 seconds    1920 × 1080    24 frames per second    Stereo
+
+The film follows a polished sphere from a tabletop experiment to the roof
+of a mechanical tower. The last shot returns to floor level as it rolls
+out of the debris.
+
+CHAPTERS
+
+00:00   Glass
+        An impact loads a glass disc. Fractures spread through a plate
+        model before 2,002 individual pieces separate, fall and collide.
+
+00:11   Porcelain
+        A cobalt vase lands on one edge of its foot. The curved shell
+        has 386 pieces held by 1,117 breakable connections. Some stay
+        attached through the fall, leaving larger sections of the rim.
+
+00:21   Ash
+        A wedge loads 529 bundles of wood fibres. Cross-grain bonds tear
+        under tension and shear while the fibres keep bending lengthwise.
+
+00:31   Steel
+        A press compresses a thin shell. The painted stripe follows the
+        folds. The steel springs back slightly as the press lifts and
+        retains about 31 percent of its original height.
+
+00:40   Concrete
+        A falling weight breaks a beam between two supports. Impacts
+        release chips and feed dust into a moving volume of air. The fine
+        material hangs over the test bed after the large fragments fall.
+
+00:50   The Escapement
+        A steel ball strikes the glass crown above ten spinning wheels.
+        The tower has 2,291 components and 6,291 connections. In this
+        simulation 5,733 connections fail as loads move down the frame.
+
+THE SECOND MIX
+
+The pictures, timing and six chapter markers are unchanged. The original
+sound was made from synthesis and simulated contacts. The new soundtrack
+layers in location recordings and sampled effects. The sounds were edited,
+retimed, filtered, mixed and placed in stereo to follow each shot.
+
+The opening separates the crack that crosses the disc from the shower
+that lands on the table. The vase breaks in stages. The knock of the foot
+comes before the sound of larger pieces of porcelain falling.
+
+Wood fibres give way in groups. The press loads a thin steel shell and
+leaves it folded. Small stones scatter around the main concrete impacts.
+A pair of close wheel strikes interrupts the longer clatter of the tower.
+Listen for them at 60.6 and 68.3 seconds.
+
+ORIGINAL WORK
+
+All images, materials, simulation code, lighting and cinematography were
+made for Yield. The original sound design and tonal underscore were
+made for this project. There is no spoken performance or outside music.
+
+The simulations are tuned for cinematography. Brittle materials have
+predefined possible fracture edges. Loads and contacts determine which
+connections fail. These are cinematic studies, not engineering tests.
+
+SOUND SOURCES
+
+The following sounds and collections are supplied under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+A Mirror Explodes   /   Joseph SARDIN
+https://bigsoundbank.com/mirror-explodes-s0387.html
+
+Fall of Stone   /   Joseph SARDIN
+https://bigsoundbank.com/fall-of-stone-s1022.html
+
+Metal grinding #3   /   Joseph SARDIN
+https://bigsoundbank.com/metal-grinding-3-s1043.html
+
+Broken twigs #2   /   Joseph SARDIN
+https://bigsoundbank.com/brindilles-cassees-2-s1300.html
+
+Broken Glass of Champagne   /   Joseph SARDIN
+https://bigsoundbank.com/broken-glass-of-champagne-s1591.html
+
+Broken plate #3   /   Joseph SARDIN
+https://bigsoundbank.com/broken-plate-3-s1645.html
+
+Falling sheet steel bar #3   /   Joseph SARDIN
+https://bigsoundbank.com/falling-sheet-steel-bar-3-s1773.html
+
+Fall 2 sheet steel bars #3   /   Joseph SARDIN
+https://bigsoundbank.com/fall-2-sheet-steel-bars-3-s1778.html
+
+Squeaking parquet #7   /   Joseph SARDIN
+https://bigsoundbank.com/squeaking-parquet-7-s3057.html
+
+Impact Sounds   /   Kenney
+https://kenney.nl/assets/impact-sounds
+
+27 Metal Audio Samples   /   blacklodgegames
+https://opengameart.org/content/27-metal-audio-samples-sfx
+
+35 wooden cracks, hits and destructions   /   Independent.nu
+https://opengameart.org/content/35-wooden-crackshitsdestructions
+
+75 CC0 breaking / falling / hit sfx   /   rubberduck
+https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+
+The short comparison clips and listening player use these same sources
+in the revised mix. The original mix uses no external audio assets.
+
+You are responsible for clearing the material for your intended use.

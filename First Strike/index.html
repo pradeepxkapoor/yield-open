@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>First Strike | Yield</title>
+  <link rel="stylesheet" href="guide/guide.css">
+  <script defer src="guide/guide.js"></script>
+</head>
+<body>
+  <a href="#stage" class="skip">Skip to the film</a>
+  <header><div class="shell bar">
+    <a class="brand" href="#top" aria-label="Yield home">
+      <svg aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17.5"/><circle cx="20" cy="20" r="4"/><path d="M20 2v14m0 8v14M4.4 11l12.1 7m7 4 12.1 7M4.4 29l12.1-7m7-4 12.1-7"/></svg>YIELD
+    </a>
+    <nav aria-label="Guide"><a href="#assets">Assets</a><a href="#sound">Sound</a><a href="#rebuild">Rebuild</a></nav>
+  </div></header>
+  <main class="shell" id="top">
+    <div class="heading">
+      <div><p class="kicker">01 &nbsp; / &nbsp; OPENING SHOT</p><h1>First Strike</h1></div>
+      <a class="primary" href="scenes/First%20Strike.blend" download>Blender scene <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero">
+      <div class="player" id="stage">
+        <div class="screen">
+          <video id="film" width="1920" height="1080" controls preload="metadata" playsinline poster="preview/first-strike.png" src="preview/first-strike.mp4" aria-label="A pendulum breaks a glass guard and a flywheel falls into its slings" aria-describedby="synopsis">
+            <a href="preview/first-strike.mp4">Open the movie</a>
+          </video>
+          <button id="bigPlay" class="over" type="button" aria-label="Play shot" hidden>
+            <svg viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1 21 12 2 23Z"/></svg>
+          </button>
+        </div>
+        <div class="controls" id="controls" hidden>
+          <button id="toggle" aria-label="Play" title="Play or pause" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M5 3 21 12 5 21Z"/></svg>
+          </button>
+          <button id="prev" type="button" title="Previous frame" aria-label="Previous frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h2v16H4zM20 4 7 12 20 20Z"/></svg></button>
+          <button id="next" type="button" title="Next frame" aria-label="Next frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 4h2v16h-2zM4 4 17 12 4 20Z"/></svg></button>
+          <input id="seek" type="range" aria-label="Shot frame" min="1" max="228" value="1" step="1">
+          <output for="seek" id="counter">001 / 228</output>
+          <button id="mute" aria-label="Mute" type="button" title="Toggle sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z"/><path id="waves" d="M15 8q4 4 0 8M18 5q7 7 0 14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          <button id="full" aria-label="Fullscreen" type="button" title="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        </div>
+        <p id="playError" role="alert" hidden>Open the <a href="preview/first-strike.mp4">movie</a> in a video player. The rest of the kit works independently.</p>
+      </div>
+      <aside>
+        <div class="cap"><h2>Shot cues</h2><small>FRAME</small></div>
+        <ol id="cues">
+          <li><button data-frame="1" aria-current="true">In flight <b>001</b></button></li>
+          <li><button data-frame="49">First contact <b>049</b></button></li>
+          <li><button data-frame="67">Glass gives way <b>067</b></button></li>
+          <li><button data-frame="89">Brake tears loose <b>089</b></button></li>
+          <li><button data-frame="127">Wheel drops <b>127</b></button></li>
+          <li><button data-frame="180">Slings catch <b>180</b></button></li>
+          <li><button data-frame="227">Last strands <b>227</b></button></li>
+        </ol>
+        <div class="spec"><span>9.5 seconds</span><span>24 fps</span><span>1080p</span></div>
+      </aside>
+    </div>
+    <div class="subline">
+      <p id="synopsis">A steel ball breaks through the guard. The brake tears free and the slings catch the falling wheel. Individual wires begin to snap.</p>
+      <a href="preview/first-strike.mp4" download>Save movie ↓</a>
+    </div>
+    <section id="assets">
+      <div class="intro"><div><p class="kicker">01 &nbsp; / &nbsp; GEOMETRY</p><h2>Take it apart</h2></div>
+        <p>Use the complete motion or pick a single prop. These GLBs include simple materials and real pivots. Use the Blender scene for the hall, wear, lighting and effects.</p></div>
+      <div class="grid links">
+        <a href="props/mechanism.glb" class="feature" download><small>ANIMATED &nbsp; / &nbsp; GLB</small>Whole mechanism<span>↓</span></a>
+        <a href="props/flywheel.glb" download><small>01 &nbsp; / &nbsp; AXLE</small>Flywheel<span>↓</span></a>
+        <a href="props/pendulum.glb" download><small>02 &nbsp; / &nbsp; BALL CENTER</small>Pendulum<span>↓</span></a>
+        <a href="props/guard.glb" download><small>03 &nbsp; / &nbsp; IMPACT POINT</small>Glass guard<span>↓</span></a>
+        <a href="props/brake.glb" download><small>04 &nbsp; / &nbsp; FOOT</small>Brake shoe<span>↓</span></a>
+        <a href="props/governor.glb" download><small>05 &nbsp; / &nbsp; AXLE</small>Governor<span>↓</span></a>
+        <a href="props/pinion.glb" download><small>06 &nbsp; / &nbsp; AXLE</small>Pinion<span>↓</span></a>
+        <a href="props/suspension.glb" download><small>07 &nbsp; / &nbsp; LOWER END</small>Wire sling<span>↓</span></a>
+        <a href="props/bolt.glb" download><small>08 &nbsp; / &nbsp; HEX HEAD</small>Stud<span>↓</span></a>
+      </div>
+      <a href="props/catalog.json" class="more">Dimensions, axes and triangle counts ↗</a>
+    </section>
+    <section id="sound">
+      <div class="intro"><div><p class="kicker">02 &nbsp; / &nbsp; AUDIO</p><h2>Hear the layers</h2></div>
+        <p>Play a layer on its own. All four start at frame one. Mix them together or use the mastered stereo track.</p></div>
+      <div class="stems">
+        <div><h3>Mill <small>ROOM AND MOTION</small></h3><audio controls preload="none" src="audio/mix/Mill.wav" aria-label="Mill stem"></audio><a href="audio/mix/Mill.wav" download>Mill.wav ↓</a></div>
+        <div><h3>Glass <small>CRACKS AND SHARDS</small></h3><audio controls preload="none" src="audio/mix/Glass.wav" aria-label="Glass stem"></audio><a href="audio/mix/Glass.wav" download>Glass.wav ↓</a></div>
+        <div><h3>Iron <small>BRAKE AND WHEEL</small></h3><audio controls preload="none" src="audio/mix/Iron.wav" aria-label="Iron stem"></audio><a href="audio/mix/Iron.wav" download>Iron.wav ↓</a></div>
+        <div><h3>Sling <small>CATCH AND RECOIL</small></h3><audio controls preload="none" src="audio/mix/Sling.wav" aria-label="Sling stem"></audio><a href="audio/mix/Sling.wav" download>Sling.wav ↓</a></div>
+      </div>
+      <div class="extras"><a href="scenes/Sound%20edit.blend" download>Blender timeline ↓</a><a href="audio/mix/First%20Strike.wav" download>24-bit master ↓</a><a href="audio/mix/events.csv" download>Event list ↓</a><a href="audio/mix.json">Mix settings ↗</a></div>
+    </section>
+    <section id="rebuild">
+      <div class="intro"><div><p class="kicker">03 &nbsp; / &nbsp; SCENE PRESET</p><h2>Make a variation</h2></div>
+        <p>Choose a finish and how the mechanism fails. This changes the next rebuild. The original film above stays intact.</p></div>
+      <form id="preset">
+        <div class="palette">
+          <label><input id="enamel_dark" type="color" value="#051d21"><span>Enamel shade</span></label>
+          <label><input id="enamel_light" type="color" value="#0e4740"><span>Enamel light</span></label>
+          <label><input id="gold_dark" type="color" value="#ad6d22"><span>Brass shade</span></label>
+          <label><input id="gold_light" type="color" value="#f6c871"><span>Brass light</span></label>
+        </div>
+        <div class="sliders">
+          <label>Radial cracks <output for="glass_rays">34</output><input type="range" id="glass_rays" min="12" max="72" value="34"></label>
+          <label>Broken wires <output for="wire_breaks">14</output><input type="range" id="wire_breaks" min="0" max="14" value="14"></label>
+          <label>Wheel speed <output for="wheel_speed">2.24 rad/s</output><input type="range" id="wheel_speed" min="1" max="4" value="2.24" step="0.01"></label>
+          <label>Exposure <output for="exposure">−1.82 EV</output><input type="range" id="exposure" min="-3.5" max="0" value="-1.82" step="0.01"></label>
+        </div>
+        <div class="action"><button class="primary" type="submit">Save preset <span aria-hidden="true">↓</span></button><button type="reset">Reset</button><label><input type="checkbox" id="initial_dust" checked> Impact dust</label></div>
+        <p class="hint" id="saved" role="status">Place <code>preset.json</code> beside this page, then run the command below from this folder. It creates a separate Blender scene.</p>
+        <pre><code>blender -b --factory-startup --python-exit-code 1 -P scene/build.py -- --settings preset.json --save Variant.blend</code></pre>
+      </form>
+      <div class="extras"><a href="README.md">Full build guide ↗</a><a href="workflow/FirstStrike.cube" download>Color look ↓</a><a href="scene/settings.json">Original settings ↗</a></div>
+    </section>
+  </main>
+  <footer class="shell"><span>YIELD &nbsp; / &nbsp; FIRST STRIKE</span><div><a href="CREDITS.md">Credits</a><a href="LICENSE">License</a><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>

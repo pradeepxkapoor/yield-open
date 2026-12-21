@@ -1,0 +1,16 @@
+{
+  "seed": 4261,
+  "samples": 72,
+  "exposure": -1.25,
+  "shutter": 0.32,
+  "enamel_dark": "061d22",
+  "enamel_light": "0c5448",
+  "gold_dark": "a66519",
+  "gold_light": "ffd177",
+  "ribs": 28,
+  "clips": 11,
+  "cords": 42,
+  "filaments": 9,
+  "wheel_speed": 1,
+  "initial_dust": true
+}

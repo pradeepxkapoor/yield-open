@@ -1,0 +1,161 @@
+{
+  "title": "Yield | Under Load",
+  "frames_per_second": 24,
+  "rate": 48000,
+  "width": 1920,
+  "height": 1080,
+  "seed": 27015,
+  "clips": [
+    {
+      "id": "strike",
+      "title": "First Strike",
+      "start": 0,
+      "end": 228,
+      "length": 228,
+      "gain_db": -0.51,
+      "look": "mill",
+      "internal": [],
+      "description": "Slings catch the wheel.",
+      "bridge_ms": 0
+    },
+    {
+      "id": "glass",
+      "title": "Plate Glass",
+      "start": 55,
+      "end": 196,
+      "length": 264,
+      "gain_db": 1.36,
+      "look": "table",
+      "internal": [
+        130
+      ],
+      "description": "The same sphere opens a web of cracks.",
+      "bridge_ms": 103
+    },
+    {
+      "id": "filament",
+      "title": "Filament",
+      "start": 51,
+      "end": 225,
+      "length": 348,
+      "gain_db": -0.73,
+      "look": "lamp",
+      "internal": [],
+      "description": "Light catches the last curved slivers.",
+      "bridge_ms": 179
+    },
+    {
+      "id": "porcelain",
+      "title": "Cobalt",
+      "start": 20,
+      "end": 145,
+      "length": 240,
+      "gain_db": 0.36,
+      "look": "table",
+      "internal": [
+        47,
+        96
+      ],
+      "description": "A hard rim breaks on one side.",
+      "bridge_ms": 199
+    },
+    {
+      "id": "steel",
+      "title": "Steel",
+      "start": 32,
+      "end": 144,
+      "length": 216,
+      "gain_db": -1.15,
+      "look": "table",
+      "internal": [
+        49,
+        107
+      ],
+      "description": "The stripe follows a folding shell.",
+      "bridge_ms": 137
+    },
+    {
+      "id": "concrete",
+      "title": "Concrete",
+      "start": 21,
+      "end": 134,
+      "length": 240,
+      "gain_db": -0.73,
+      "look": "table",
+      "internal": [
+        43,
+        103
+      ],
+      "description": "The beam fails between two supports.",
+      "bridge_ms": 111
+    },
+    {
+      "id": "wood",
+      "title": "Ash",
+      "start": 29,
+      "end": 132,
+      "length": 240,
+      "gain_db": 0.28,
+      "look": "table",
+      "internal": [
+        48,
+        106
+      ],
+      "description": "A wedge opens the fibres along the grain.",
+      "bridge_ms": 161
+    },
+    {
+      "id": "belt",
+      "title": "The Drive Belt",
+      "start": 0,
+      "end": 168,
+      "length": 168,
+      "gain_db": -0.56,
+      "look": "mill",
+      "internal": [],
+      "description": "The last cord holds, then parts.",
+      "bridge_ms": 232
+    },
+    {
+      "id": "gauge",
+      "title": "Redline",
+      "start": 0,
+      "end": 180,
+      "length": 180,
+      "gain_db": 0.04,
+      "look": "mill",
+      "internal": [],
+      "description": "The needle hits its stop.",
+      "bridge_ms": 198
+    },
+    {
+      "id": "oil",
+      "title": "The Oil Line",
+      "start": 0,
+      "end": 168,
+      "length": 168,
+      "gain_db": -1.19,
+      "look": "mill",
+      "internal": [],
+      "description": "An amber drop reflects the engine hall.",
+      "bridge_ms": 182
+    },
+    {
+      "id": "cascade",
+      "title": "Cascade",
+      "start": 0,
+      "end": 312,
+      "length": 312,
+      "gain_db": 0.84,
+      "look": "mill",
+      "internal": [],
+      "description": "The ropes part. The pendulum returns.",
+      "bridge_ms": 243
+    }
+  ],
+  "mix_db": {
+    "Location": 0,
+    "Flywheel": 0,
+    "Rooms": 0
+  }
+}

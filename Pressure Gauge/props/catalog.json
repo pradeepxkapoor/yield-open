@@ -1,0 +1,114 @@
+{
+  "housing": {
+    "file": "housing.glb",
+    "source_object": "Gauge housing",
+    "origin": "Centre of dial",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.4134,
+      0.42775,
+      0.10048
+    ],
+    "triangles": 117780,
+    "materials": 10
+  },
+  "scale": {
+    "file": "scale.glb",
+    "source_object": "Dial assembly",
+    "origin": "Centre of dial",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.341,
+      0.341,
+      0.0095
+    ],
+    "triangles": 25759,
+    "materials": 9
+  },
+  "pointer": {
+    "file": "pointer.glb",
+    "source_object": "Pointer",
+    "origin": "Needle spindle",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.24772,
+      0.02457,
+      0.00875
+    ],
+    "triangles": 3412,
+    "materials": 6
+  },
+  "sector": {
+    "file": "sector.glb",
+    "source_object": "Sector wheel",
+    "origin": "Spindle",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.07758,
+      0.07758,
+      0.01904
+    ],
+    "triangles": 19120,
+    "materials": 6
+  },
+  "pinion": {
+    "file": "pinion.glb",
+    "source_object": "Pinion",
+    "origin": "Spindle",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.04039,
+      0.04039,
+      0.01752
+    ],
+    "triangles": 15792,
+    "materials": 6
+  },
+  "valve": {
+    "file": "valve.glb",
+    "source_object": "Gate valve",
+    "origin": "Valve stem",
+    "axis_blender": "Z",
+    "axis_gltf": "+Y",
+    "size_m_xyz_gltf": [
+      0.4513,
+      0.12927,
+      0.0986
+    ],
+    "triangles": 19844,
+    "materials": 8
+  },
+  "feed": {
+    "file": "feed.glb",
+    "source_object": "Feed assembly",
+    "origin": "Gauge centre",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.82336,
+      0.22806,
+      0.06518
+    ],
+    "triangles": 41988,
+    "materials": 7
+  },
+  "wheel": {
+    "file": "wheel.glb",
+    "source_object": "Pump wheel",
+    "origin": "Shaft",
+    "axis_blender": "Y",
+    "axis_gltf": "-Z",
+    "size_m_xyz_gltf": [
+      0.92183,
+      0.92183,
+      0.29105
+    ],
+    "triangles": 199164,
+    "materials": 10
+  }
+}

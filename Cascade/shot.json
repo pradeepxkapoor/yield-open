@@ -1,0 +1,88 @@
+{
+  "title": "Cascade",
+  "frames": 312,
+  "movie": "preview/cascade.mp4",
+  "files": [
+    "scenes/Cascade.blend",
+    "scenes/Sound edit.blend",
+    "preview/cascade.mp4",
+    "preview/cascade.png",
+    "scene/build.py",
+    "workflow/render.py",
+    "workflow/finish.py",
+    "audio/mix.py",
+    "CREDITS.md",
+    "README.md",
+    "LICENSE",
+    "workflow/DriveBelt.cube",
+    "props/motion.json",
+    "reference-prompt.txt",
+    "workflow/export_motion.py",
+    "index.html",
+    "audio/mix/Cascade.wav",
+    "scene/rigid.npz",
+    "workflow/check_cache.py",
+    "scene/solve.py",
+    "fonts/OFL.txt",
+    "components/scale.glb",
+    "components/housing.glb",
+    "components/sector.glb",
+    "components/rupture.glb",
+    "components/valve.glb",
+    "components/feed.glb",
+    "components/nut.glb",
+    "components/threads.glb",
+    "components/olive.glb"
+  ],
+  "markers": [
+    [
+      1,
+      "The held wheel"
+    ],
+    [
+      17,
+      "First wire"
+    ],
+    [
+      32,
+      "Sling failure"
+    ],
+    [
+      63,
+      "Drive bed"
+    ],
+    [
+      82,
+      "Rim splits"
+    ],
+    [
+      111,
+      "Wood and glass"
+    ],
+    [
+      140,
+      "Hub impact"
+    ],
+    [
+      180,
+      "Gallery folds"
+    ],
+    [
+      210,
+      "Pipework"
+    ],
+    [
+      243,
+      "Final blow"
+    ],
+    [
+      288,
+      "Aftershock"
+    ],
+    [
+      312,
+      "Rest"
+    ]
+  ],
+  "fps": 24
+}

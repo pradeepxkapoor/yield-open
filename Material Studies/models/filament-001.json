@@ -1,0 +1,81 @@
+{
+  "study": "filament",
+  "frame": 1,
+  "metres_per_unit": 0.1,
+  "source_height_subtracted": -0.95,
+  "bounds_m_y_up": [
+    [
+      -0.06400000303983688,
+      0.0,
+      -0.06400000303983688
+    ],
+    [
+      0.06400000303983688,
+      0.21150000393390656,
+      0.06400000303983688
+    ]
+  ],
+  "triangles": 625148,
+  "groups": [
+    {
+      "name": "Black",
+      "triangles": 384
+    },
+    {
+      "name": "Brass",
+      "triangles": 31052
+    },
+    {
+      "name": "Glass",
+      "triangles": 108324
+    },
+    {
+      "name": "Chip",
+      "triangles": 372
+    },
+    {
+      "name": "Bronze",
+      "triangles": 84
+    },
+    {
+      "name": "Rim",
+      "triangles": 2512
+    },
+    {
+      "name": "Board",
+      "triangles": 1280
+    },
+    {
+      "name": "Tungsten",
+      "triangles": 481140
+    }
+  ],
+  "source_frame": 1,
+  "source_frames": 348,
+  "simulation_seconds": -0.012049278908001572,
+  "fps": 24,
+  "camera": {
+    "eye": [
+      -0.20000000298023224,
+      -1.9500000476837158,
+      1.0499999523162842
+    ],
+    "forward": [
+      -0.08153719455003738,
+      0.99373459815979,
+      -0.07644112408161163
+    ],
+    "right": [
+      0.9966506958007812,
+      0.08177646994590759,
+      0.0
+    ],
+    "up": [
+      -0.0062510850839316845,
+      0.07618509978055954,
+      0.9970740675926208
+    ],
+    "horizontal_fov_deg": 48.45548629760742,
+    "coordinate_space": "Source, Z up, before floor-centering or scale"
+  }
+}

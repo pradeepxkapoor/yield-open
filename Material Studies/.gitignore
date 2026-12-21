@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+*.blend1
+*.png.part
+studio/cache/*_fog.npy
+studio/cache/filter.so

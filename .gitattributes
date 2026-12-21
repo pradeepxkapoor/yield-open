@@ -1,0 +1,20 @@
+* text=auto eol=lf
+*.blend binary
+*.glb binary
+*.wav binary
+*.mp4 binary
+*.npz binary
+*.npy binary
+*.ttf binary
+*.jpg binary
+*.png binary
+*.pdf binary
+*.pptx binary
+library/packed/*.js -text
+
+*.ogg binary
+*.cube text eol=lf
+*.otio text eol=lf
+library/packed/*.js linguist-generated=true
+library/catalog.js linguist-generated=true
+*.cube linguist-generated=true

@@ -1,0 +1,15 @@
+{
+  "duration_seconds": 7,
+  "sample_rate": 48000,
+  "seed": 589,
+  "levels_db": {
+    "Mill": 0,
+    "Fitting": 0,
+    "Oil": 0,
+    "Drops": 0
+  },
+  "room_seconds": 1.85,
+  "room_gain": 0.29,
+  "target_lufs": -14,
+  "peak_dbtp": -1.8
+}

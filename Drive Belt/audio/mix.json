@@ -1,0 +1,15 @@
+{
+  "duration_seconds": 7,
+  "sample_rate": 48000,
+  "seed": 401,
+  "levels_db": {
+    "Mill": 0,
+    "Rubber": 0,
+    "Steel": 0,
+    "Cords": 0
+  },
+  "room_seconds": 1.85,
+  "room_gain": 0.29,
+  "target_lufs": -14,
+  "peak_dbtp": -1.8
+}
